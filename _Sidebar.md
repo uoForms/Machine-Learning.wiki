@@ -33,7 +33,7 @@
 * [Prediction]
 * [Clustering] 
 
-**Advanced Topics **
+**Advanced Topics**
 
 * [Text Mining, Bayesian approach, Web Mining] 
 
