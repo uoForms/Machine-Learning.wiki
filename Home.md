@@ -1,1 +1,1 @@
-* Welcome to the Data-Mining wiki!
+## Welcome to the Data-Mining wiki!
