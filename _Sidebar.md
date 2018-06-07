@@ -20,7 +20,7 @@
 * [Data transformation]
 * [Data reduction]
 
-**Data Mining tools and applications. **
+**Data Mining tools and applications**
 
 * [Installing Weka]
 * [Installing System R]
