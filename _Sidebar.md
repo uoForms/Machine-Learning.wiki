@@ -49,6 +49,10 @@
 * [k-Means Clustering]
 * [Hierarchical clustering]
 
+**Association rules**
+
+* [What is association rules]
+* [Market basket analysis]
 
 **Data Mining tools and applications**
 
