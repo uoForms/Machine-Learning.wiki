@@ -2,23 +2,31 @@
 
 * [What is Data Mining?]
 * [Data mining goals] 
-* [Stages of the data mining process] 
+* [Data objects and statistical concepts.]
 * [Data Mining techniques]
 * [Applications]
 
 **Related Technologies**
 
 * [Machine Learning]
-* [OLAP]
-* [Statistics]
-* [DBMS]
+* [Neural network]
+* [Visualization]
+* [statistical analysis]
+* [Pattern recognition]
 
-**Stages of Data Mining**
+**Data warehouse and OLAP**
 
-* [Data preprocessing] 
+* [Revision of relational database]
+* [Data warehouse concept]
+* [What is OLAP]
+
+**Data preprocessing concepts**
+ 
 * [Data cleaning]
-* [Data transformation]
+* [Data integration]
 * [Data reduction]
+* [Data transformation]
+* [Data discretization]
 
 **Data Mining tools and applications**
 
