@@ -54,6 +54,13 @@
 * [What is association rules]
 * [Market basket analysis]
 
+**Prediction**
+
+* [Bayesian networks]
+* [Regression methods]
+* [Linear models ]
+* [Assessing Prediction Performance]
+
 **Data Mining tools and applications**
 
 * [Installing Weka]
