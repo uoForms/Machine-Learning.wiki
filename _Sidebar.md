@@ -42,6 +42,12 @@
 * [Bayes Rule, Naïve Bayes]
 * [decision tree]
 * [Rule-based classification]
+* [Neural sets]
+
+**Clustering**
+
+* [k-Means Clustering]
+* [Hierarchical clustering]
 
 
 **Data Mining tools and applications**
