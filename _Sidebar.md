@@ -4,6 +4,7 @@
 * [Data mining goals] 
 * [Data objects and statistical concepts.]
 * [Data Mining techniques]
+* [Supervised vs. Unsupervised Learning]
 * [Applications]
 
 **Related Technologies**
@@ -28,18 +29,27 @@
 * [Data transformation]
 * [Data discretization]
 
-**Data Mining tools and applications**
-
-* [Installing Weka]
-* [Installing System R]
-* [Installing Rapid Miner] 
-
 **Data Mining Algorithms**
 
 * [Association rules]
 * [Classification] 
 * [Prediction]
 * [Clustering] 
+
+**Classification**
+
+* [Classification and prediction]
+* [Bayes Rule, Naïve Bayes]
+* [decision tree]
+* [Rule-based classification]
+
+
+**Data Mining tools and applications**
+
+* [Installing Weka]
+* [Installing System R]
+* [Installing Rapid Miner] 
+
 
 **Advanced Topics**
 
