@@ -1,7 +1,7 @@
 **Introduction**
 
 * [What is Data Mining?](https://github.com/uoForms/Data-Mining/wiki)
-* [Data mining goals] (https://github.com/uoForms/Data-Mining/wiki)
+* [Data mining goals](https://github.com/uoForms/Data-Mining/wiki)
 * [Data objects and statistical concepts.](https://github.com/uoForms/Data-Mining/wiki)
 * [Data Mining techniques] (https://github.com/uoForms/Data-Mining/wiki)
 * [Supervised vs. Unsupervised Learning] (https://github.com/uoForms/Data-Mining/wiki)
