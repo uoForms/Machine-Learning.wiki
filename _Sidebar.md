@@ -25,7 +25,7 @@
  
 * [Data cleaning](https://github.com/uoForms/Data-Mining/wiki)
 * [Data integration](https://github.com/uoForms/Data-Mining/wiki)
-* [Data reduction] (https://github.com/uoForms/Data-Mining/wiki)
+* [Data reduction](https://github.com/uoForms/Data-Mining/wiki)
 * [Data transformation](https://github.com/uoForms/Data-Mining/wiki)
 * [Data discretization](https://github.com/uoForms/Data-Mining/wiki)
 
