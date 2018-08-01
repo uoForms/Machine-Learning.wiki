@@ -3,14 +3,15 @@
 * [Home](https://github.com/uoForms/Data-Mining/wiki/Home)
 * [Getting Started](https://github.com/uoForms/Data-Mining/wiki/Getting-Started)
 
-**Introduction to Data Mining**
+**Basic Concepts**
 
-* [What is Data Mining?](https://github.com/uoForms/Data-Mining/wiki)
+* [What is Data Mining?](https://github.com/uoForms/Data-Mining/wiki/What-is-Data-Mining)
 * [Data mining goals](https://github.com/uoForms/Data-Mining/wiki)
 * [Data objects and statistical concepts.](https://github.com/uoForms/Data-Mining/wiki)
 * [Data Mining techniques](https://github.com/uoForms/Data-Mining/wiki)
 * [Supervised vs. Unsupervised Learning](https://github.com/uoForms/Data-Mining/wiki)
 * [Applications](https://github.com/uoForms/Data-Mining/wiki)
+* [Related Technologies](https://github.com/uoForms/Data-Mining/wiki/Related-Technologies)
 
 **Related Technologies**
 
