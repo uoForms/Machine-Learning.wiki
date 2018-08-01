@@ -61,8 +61,8 @@
 
 **Assignment**
 
-* [Exercise 1](https://github.com/uoForms/Data-Mining/wiki/Exercise-1)
-* [Exercise 2](https://github.com/uoForms/Data-Mining/wiki/Exercise-2)
-* [Assignment](https://github.com/uoForms/Data-Mining/wiki/Assignment)
+* [Assignment 1](https://github.com/uoForms/Data-Mining/wiki/Assignment-1)
+* [Assignment 2](https://github.com/uoForms/Data-Mining/wiki/Assignment-2)
+* [Project](https://github.com/uoForms/Data-Mining/wiki/Project)
 
 
