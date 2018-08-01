@@ -30,9 +30,15 @@
 **Data Mining Algorithms**
 
 * [Association rules](https://github.com/uoForms/Data-Mining/wiki)
-* [Classification](https://github.com/uoForms/Data-Mining/wiki)
+ * Classification
+    * [Classification and prediction](https://github.com/uoForms/Data-Mining/wiki)
+    * [Bayes Rule, Naïve Bayes](https://github.com/uoForms/Data-Mining/wiki)
+    * [decision tree](https://github.com/uoForms/Data-Mining/wiki)
+    * [Rule-based classification](https://github.com/uoForms/Data-Mining/wiki)
+    * [Neural sets](https://github.com/uoForms/Data-Mining/wiki)
 * [Prediction](https://github.com/uoForms/Data-Mining/wiki)
 * [Clustering](https://github.com/uoForms/Data-Mining/wiki)
+
 
 **Classification**
 
