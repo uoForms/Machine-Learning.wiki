@@ -13,14 +13,6 @@
 * [Applications](https://github.com/uoForms/Data-Mining/wiki)
 * [Related Technologies](https://github.com/uoForms/Data-Mining/wiki/Related-Technologies)
 
-**Related Technologies**
-
-* [Machine Learning](https://github.com/uoForms/Data-Mining/wiki)
-* [Neural network](https://github.com/uoForms/Data-Mining/wiki)
-* [Visualization](https://github.com/uoForms/Data-Mining/wiki)
-* [statistical analysis](https://github.com/uoForms/Data-Mining/wiki)
-* [Pattern recognition](https://github.com/uoForms/Data-Mining/wiki)
-
 **Data warehouse and OLAP**
 
 * [Revision of relational database](https://github.com/uoForms/Data-Mining/wiki)
