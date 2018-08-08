@@ -14,6 +14,6 @@ This exercise will cover some of the basic of data manipulation wit R. In this a
 
 **Useful function definition for this assignment**
 
-`data.frame()` : A data frame is a list of variables of the same number of rows with unique row names, given class "data.frame".
-`rep(x, times)` : rep repeats the value of x in based on the definition of times. 
+1. `data.frame()` : A data frame is a list of variables of the same number of rows with unique row names, given class "data.frame".
+2. `rep(x, times)` : rep repeats the value of x in based on the definition of times. 
 
