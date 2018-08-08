@@ -1,5 +1,7 @@
 The basics of R:
+
 **Assignment 1**
+
 R is excellent with working with Data. With very little amount of R code you can do a lot of manipulating Data.
  
 This exercise will cover some of the basic of data manipulation wit R. In this assignment we would determine the probability of someone surviving based on their ticket class on the titanic using R basics and simple Bar charts. 
@@ -13,6 +15,7 @@ _train <- read.csv(“train.csv”, header = True)_
 
 
 **Useful function definition for this assignment**
+
 data.frame() : A data frame is a list of variables of the same number of rows with unique row names, given class "data.frame".
 rep(x, times) : rep repeats the value of x in based on the definition of times. 
 
