@@ -15,7 +15,7 @@
 
 **Data warehouse and OLAP**
 
-* [Revision of relational database](https://github.com/uoForms/Data-Mining/wiki)
+* [Relational databases](https://github.com/uoForms/Data-Mining/wiki)
 * [Data warehouse concept](https://github.com/uoForms/Data-Mining/wiki)
 * [What is OLAP](https://github.com/uoForms/Data-Mining/wiki)
 
