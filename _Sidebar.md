@@ -34,12 +34,12 @@
     * [k-Means Clustering](https://github.com/uoForms/Data-Mining/wiki)
     * [Hierarchical clustering](https://github.com/uoForms/Data-Mining/wiki)
 
-**Data Mining tools and applications (F)**
+**Data Mining tools tutorials (F)**
 
-* [Installing Weka](https://github.com/uoForms/Data-Mining/wiki)
-* [Installing System R](https://github.com/uoForms/Data-Mining/wiki)
-* [Installing Rapid Miner](https://github.com/uoForms/Data-Mining/wiki)
-* [Installing Rstudio](https://github.com/uoForms/Data-Mining/wiki)  
+* [System R](https://github.com/uoForms/Data-Mining/wiki)
+* [Rstudio](https://github.com/uoForms/Data-Mining/wiki)
+* [Rapid Miner](https://github.com/uoForms/Data-Mining/wiki) 
+* [Weka](https://github.com/uoForms/Data-Mining/wiki)
 
 **Assignment**
 
