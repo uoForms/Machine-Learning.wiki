@@ -3,7 +3,7 @@
 * [Home](https://github.com/uoForms/Data-Mining/wiki/Home)
 * [Getting Started](https://github.com/uoForms/Data-Mining/wiki/Getting-Started)
 
-**Basic Concepts**
+**Basic Concepts (F)**
 
 * [What is Data Mining?](https://github.com/uoForms/Data-Mining/wiki/What-is-Data-Mining)
 * [Data mining goals](https://github.com/uoForms/Data-Mining/wiki)
@@ -13,21 +13,8 @@
 * [Applications](https://github.com/uoForms/Data-Mining/wiki)
 * [Related Technologies](https://github.com/uoForms/Data-Mining/wiki/Related-Technologies)
 
-**Data warehouse and OLAP**
 
-* [Relational databases](https://github.com/uoForms/Data-Mining/wiki)
-* [Data warehouse concept](https://github.com/uoForms/Data-Mining/wiki)
-* [What is OLAP](https://github.com/uoForms/Data-Mining/wiki)
-
-**Data preprocessing concepts**
- 
-* [Data cleaning](https://github.com/uoForms/Data-Mining/wiki)
-* [Data integration](https://github.com/uoForms/Data-Mining/wiki)
-* [Data reduction](https://github.com/uoForms/Data-Mining/wiki)
-* [Data transformation](https://github.com/uoForms/Data-Mining/wiki)
-* [Data discretization](https://github.com/uoForms/Data-Mining/wiki)
-
-**Data Mining Algorithms**
+**Data Mining Algorithms (A)**
 
 * Association rules
     * [What is association rules](https://github.com/uoForms/Data-Mining/wiki)
@@ -47,22 +34,35 @@
     * [k-Means Clustering](https://github.com/uoForms/Data-Mining/wiki)
     * [Hierarchical clustering](https://github.com/uoForms/Data-Mining/wiki)
 
-**Data Mining tools and applications**
+**Data Mining tools and applications (F)**
 
 * [Installing Weka](https://github.com/uoForms/Data-Mining/wiki)
 * [Installing System R](https://github.com/uoForms/Data-Mining/wiki)
 * [Installing Rapid Miner](https://github.com/uoForms/Data-Mining/wiki)
 * [Installing Rstudio](https://github.com/uoForms/Data-Mining/wiki)  
 
-**Advanced Topics**
-
-* [Text Mining, Bayesian approach, Web Mining](https://github.com/uoForms/Data-Mining/wiki)
-
-
 **Assignment**
 
 * [Assignment 1](https://github.com/uoForms/Data-Mining/wiki/Assignment-1)
 * [Assignment 2](https://github.com/uoForms/Data-Mining/wiki/Assignment-2)
 * [Project](https://github.com/uoForms/Data-Mining/wiki/Project)
+
+**Advanced Topics**
+
+* [Text Mining, Bayesian approach, Web Mining](https://github.com/uoForms/Data-Mining/wiki)
+
+**Data warehouse and OLAP (D)**
+
+* [Relational databases](https://github.com/uoForms/Data-Mining/wiki)
+* [Data warehouse concept](https://github.com/uoForms/Data-Mining/wiki)
+* [What is OLAP](https://github.com/uoForms/Data-Mining/wiki)
+
+**Data preprocessing concepts (D)**
+ 
+* [Data cleaning](https://github.com/uoForms/Data-Mining/wiki)
+* [Data integration](https://github.com/uoForms/Data-Mining/wiki)
+* [Data reduction](https://github.com/uoForms/Data-Mining/wiki)
+* [Data transformation](https://github.com/uoForms/Data-Mining/wiki)
+* [Data discretization](https://github.com/uoForms/Data-Mining/wiki)
 
 
