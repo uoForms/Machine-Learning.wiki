@@ -26,7 +26,7 @@ You should expect something like this:
 
 
 
-**Useful function definition for this assignment**
+**Useful function and concept definition for this assignment**
 
 1. `data.frame()` : A data frame is a list of variables of the same number of rows with unique row names, given class "data.frame".
 2. `rep(x, times)` : rep repeats the value of x in based on the definition of times. 
