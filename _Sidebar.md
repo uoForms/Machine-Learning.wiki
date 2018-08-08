@@ -34,7 +34,7 @@
     * [k-Means Clustering](https://github.com/uoForms/Data-Mining/wiki)
     * [Hierarchical clustering](https://github.com/uoForms/Data-Mining/wiki)
 
-**Data Mining tools tutorials (F)**
+**Data Mining tool tutorials (F)**
 
 * [System R](https://github.com/uoForms/Data-Mining/wiki)
 * [Rstudio](https://github.com/uoForms/Data-Mining/wiki)
