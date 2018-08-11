@@ -1,4 +1,4 @@
-**Overview**
+# **Overview**
 
 * [Home](https://github.com/uoForms/Data-Mining/wiki/Home)
 * [Getting Started](https://github.com/uoForms/Data-Mining/wiki/Getting-Started)
@@ -30,7 +30,7 @@
     * [Regression methods](https://github.com/uoForms/Data-Mining/wiki)
     * [Linear models ](https://github.com/uoForms/Data-Mining/wiki)
     * [Assessing Prediction Performance](https://github.com/uoForms/Data-Mining/wiki)
-* [Clustering] (https://github.com/uoForms/Data-Mining/clustering)
+* Clustering
     * [k-Means Clustering](https://github.com/uoForms/Data-Mining/wiki)
     * [Hierarchical clustering](https://github.com/uoForms/Data-Mining/wiki)
 
