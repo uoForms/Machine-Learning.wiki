@@ -9,7 +9,7 @@ This exercise will cover some of the basic of data analysis and manipulation wit
 1.	**Setting up your environment**: Download R studio and R “RStudio provides popular open source and enterprise-ready professional software for the R statistical computing environment.”
 2.	Go to [Kaggle]( https://www.kaggle.com/) competitions.Get the titanic test and train dataset. You would have to sign up to Kaggle or you would not have access to the competitions. 
 3.	**Reading CSV file**: Read the train and test csv file you have downloaded from Kaggle. To read your csv file use the following code: `train <- read.csv(“train.csv”, header = True)`
-4.	**Adding a Variable (Survived) to a data frame:** After reading the csv files you would realize that test.csv has 10 variables and train.csv has 11 variables. In this exercise you would create a new data frame called test.survived by adding a new variable to test.csv to make it 11 variables using the following code: 
+4.	**Adding a Variable (Survived) to a data frame:** After reading the csv files you would realize that test.csv and train.csv has 10 and 11 variables respectively. In this exercise you would create a new data frame called test.survived by adding a new variable to test.csv to make it 11 variables using the following code: 
 `test.survived <- data.frame(survived = rep(“None”, nrow(test)), test[,])`
 5.	**Combining data frames:** Combine train dataset and test.survived dataset using following code:
 `data.combined <- rbind(train, test.survived)`
