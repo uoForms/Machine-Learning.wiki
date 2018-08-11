@@ -16,7 +16,7 @@
 
 **Data Mining Algorithms (A)**
 
-* [Association rules](https://github.com/uoForms/Data-Mining/wiki)
+* [Association rules](https://github.com/uoForms/Data-Mining/wiki/Association-rules)
     * [What is association rules](https://github.com/uoForms/Data-Mining/wiki)
     * [Market basket analysis](https://github.com/uoForms/Data-Mining/wiki)
  * [Classification](https://github.com/uoForms/Data-Mining/wiki)
