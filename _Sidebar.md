@@ -16,21 +16,21 @@
 
 **Data Mining Algorithms (A)**
 
-* Association rules
+* [Association rules](https://github.com/uoForms/Data-Mining/wiki)
     * [What is association rules](https://github.com/uoForms/Data-Mining/wiki)
     * [Market basket analysis](https://github.com/uoForms/Data-Mining/wiki)
- * Classification
+ * [Classification](https://github.com/uoForms/Data-Mining/wiki)
     * [Classification and prediction](https://github.com/uoForms/Data-Mining/wiki)
     * [Bayes Rule, Naïve Bayes](https://github.com/uoForms/Data-Mining/wiki)
     * [decision tree](https://github.com/uoForms/Data-Mining/wiki)
     * [Rule-based classification](https://github.com/uoForms/Data-Mining/wiki)
     * [Neural sets](https://github.com/uoForms/Data-Mining/wiki)
-* Prediction
+* [Prediction](https://github.com/uoForms/Data-Mining/wiki)
     * [Bayesian networks](https://github.com/uoForms/Data-Mining/wiki)
     * [Regression methods](https://github.com/uoForms/Data-Mining/wiki)
     * [Linear models ](https://github.com/uoForms/Data-Mining/wiki)
     * [Assessing Prediction Performance](https://github.com/uoForms/Data-Mining/wiki)
-* Clustering
+* [Clustering](https://github.com/uoForms/Data-Mining/wiki)
     * [k-Means Clustering](https://github.com/uoForms/Data-Mining/wiki)
     * [Hierarchical clustering](https://github.com/uoForms/Data-Mining/wiki)
 
