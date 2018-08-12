@@ -10,8 +10,8 @@ In this assignment we have to do mining of crime data using R. For this we would
 * library (chron) – to change the date to the format we want.
 
 
-i   **Time of the day that has the most number of crime**
-ii  **What type of crime is committed in the most**
-iii **Days of the week and Month of the year that has the highest number of crimes**
+(i)   **Time of the day that has the most number of crime**
+(ii)  **What type of crime is committed in the most**
+(iii) **Days of the week and Month of the year that has the highest number of crimes**
 
 For more information, please refer https://www.researchgate.net/publication/277020625_CRIME_MINING_AND_INVESTIGATION_USING_R
