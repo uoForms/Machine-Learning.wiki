@@ -11,3 +11,5 @@ In this assignment we have to do mining of crime data using R. For this we would
 **-	Time of the day that has the most number of crime**
 **-	What type of crime is committed in the most**
 **-	Days of the week and Month of the year that has the highest number of crimes**
+
+For more information, please refer https://www.researchgate.net/publication/277020625_CRIME_MINING_AND_INVESTIGATION_USING_R
