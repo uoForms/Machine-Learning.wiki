@@ -1,0 +1,7 @@
+In data mining, this type of cluster analysis builds hierarchy of clusters. It clusters similar instances of a group by using the similarities of them. For the same, use of similarity distance measure like Euclidean measure is required. There are 2 types of hierarchical clustering methods, which are as follows;
+1.	Bottom up (Agglomerative): A bottom up clustering algorithm initiates with clusters which each of them contain only one instance and for each iteration merges the most similar clusters until the stopping criterion is met such as a requested number k of clusters is achieved. The steps of agglomerative clustering are as follows;
+A.	Start the process by assigning each item to its own cluster, so that if we have N items, we will have N clusters, each containing just one item. 
+B.	Find the most similar pair of clusters and merge them into a single cluster, so that we have now one less cluster.
+C.	Compute similarities between the new cluster and each of the old clusters.
+D.	Repeat steps B and C until all items are clustered into a single cluster of size N.
+2.	Top down (Divisive): In this algorithm, the reverse of bottom up algorithm happens. A divisive algorithm can be considered as the reverse form of an agglomerative algorithm that starts with one cluster containing all instances and at each iteration split the most appropriate cluster until a stopping criterion such as a requested number k of clusters is achieved
