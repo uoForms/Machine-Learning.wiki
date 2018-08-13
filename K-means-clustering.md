@@ -9,8 +9,8 @@
  
 3.	Recalculate the centre of the clusters and move items nearby to the clusters.
 
-
 ![3](https://user-images.githubusercontent.com/38759956/44039613-73c44e2c-9ee7-11e8-9568-b5353e47d785.png)
+
 4.	Repeat steps 2 and 3 until the clusters stops changing their positions and move cluster centre to cluster
 
 
