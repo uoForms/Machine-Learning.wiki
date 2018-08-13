@@ -30,7 +30,7 @@
     * [Regression methods](https://github.com/uoForms/Data-Mining/wiki)
     * [Linear models ](https://github.com/uoForms/Data-Mining/wiki)
     * [Assessing Prediction Performance](https://github.com/uoForms/Data-Mining/wiki)
-* Clustering
+* [Clustering](https://github.com/uoForms/Data-Mining/wiki/Clustering)
     * [K-Means Clustering](https://github.com/uoForms/Data-Mining/wiki/K-Means-Clustering)
     * [Hierarchical Clustering](https://github.com/uoForms/Data-Mining/wiki/Hierarchical-Clustering)
 
