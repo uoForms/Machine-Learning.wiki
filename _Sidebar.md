@@ -8,13 +8,13 @@
 * [What is Data Mining?](https://github.com/uoForms/Data-Mining/wiki/What-is-Data-Mining)
 * [Data mining goals](https://github.com/uoForms/Data-Mining/wiki)
 * [Data objects and statistical concepts.](https://github.com/uoForms/Data-Mining/wiki)
-* [Data Mining techniques](https://github.com/uoForms/Data-Mining/wiki)
+* [Machine Learning techniques](https://github.com/uoForms/Data-Mining/wiki)
 * [Supervised vs. Unsupervised Learning](https://github.com/uoForms/Data-Mining/wiki)
 * [Applications](https://github.com/uoForms/Data-Mining/wiki)
 * [Related Technologies](https://github.com/uoForms/Data-Mining/wiki/Related-Technologies)
 
 
-**Data Mining Algorithms (A)**
+**Machine Learning Algorithms (A)**
 
 * Association rules
     * [What is association rules](https://github.com/uoForms/Data-Mining/wiki)
@@ -34,7 +34,7 @@
     * [K-Means Clustering](https://github.com/uoForms/Data-Mining/wiki/K-Means-Clustering)
     * [Hierarchical Clustering](https://github.com/uoForms/Data-Mining/wiki/Hierarchical-Clustering)
 
-**Data Mining tool tutorials (F)**
+**Machine Learning tool tutorials (F)**
 
 * [System R](https://github.com/uoForms/Data-Mining/wiki)
 * [Rstudio](https://github.com/uoForms/Data-Mining/wiki)
