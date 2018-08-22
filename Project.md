@@ -1,27 +1,29 @@
 This is the final project for this machine learning course and it will test some medium to high level machine learning algorithm knowledge. US crime arrest data set will be used for this final project.  The steps for this project is as follows:
 
-Part A:
+**Part A**:
 
 1.	Download the data set from the link https://www.kaggle.com/deepakg/usarrests. It can also be downloaded form https://vincentarelbundock.github.io/Rdatasets/datasets.html (search for USArrests). 
 
 2.	Clean the data for importing into a suitable tool and to use for analysis. All missing values should be either estimated or removed for the cleaning purpose.
 
-  [If you are using R, _na.omit_ function will be helpful]
+     [If you are using R, _na.omit_ function will be helpful]
 
 3.	Standardize the data set so that they have zero mean value and standard deviation of one.
 
-  [If you are using R, _scale_ function will be helpful]
+     [If you are using R, _scale_ function will be helpful]
 
-4.	Use an appropriate algorithm to group the observations of the data sets by measuring the distances. Use either Euclidean distance (https://en.wikipedia.org/wiki/Euclidean_distance). (N.B – Bonus mark for calculating dissimilarity measures. You can use Pearson correlation distance, Spearman correlation distance or Kendall correlation distance).
+4.	Use an appropriate algorithm to group the observations of the data sets by measuring the distances. Use either Euclidean distance (https://en.wikipedia.org/wiki/Euclidean_distance). 
 
-[If you are using R, get_dist and fviz_dist function will be helpful]
+     (N.B – Bonus mark for calculating dissimilarity measures. You can use Pearson correlation distance, Spearman correlation distance or Kendall correlation distance).
 
-Part B: 
+      [If you are using R, _get_dist_ and _fviz_dist_ function will be helpful]
+
+**Part B**: 
 
 Use the K-means clustering concept for the following part. Use extensively the appropriate tool (R or RapidMiner or Weka) based on your convenience for this section.
 1.	Use the K-means clustering algorithm for the USArrest data set by the following steps: 
 
-[If you are using R, kmeans, centers, nstart and fviz_cluster will be helpful]
+    [If you are using R, kmeans, centers, nstart and fviz_cluster will be helpful]
 
     a.	Assign the number of clusters (K) that is to be created
 
