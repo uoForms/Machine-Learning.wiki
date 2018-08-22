@@ -6,11 +6,11 @@ Part A:
 
 2.	Clean the data for importing into a suitable tool and to use for analysis. All missing values should be either estimated or removed for the cleaning purpose.
 
- [If you are using R, na.omit function will be helpful]
+  [If you are using R, _na.omit_ function will be helpful]
 
 3.	Standardize the data set so that they have zero mean value and standard deviation of one.
 
-[If you are using R, scale function will be helpful]
+  [If you are using R, _scale_ function will be helpful]
 
 4.	Use an appropriate algorithm to group the observations of the data sets by measuring the distances. Use either Euclidean distance (https://en.wikipedia.org/wiki/Euclidean_distance). (N.B – Bonus mark for calculating dissimilarity measures. You can use Pearson correlation distance, Spearman correlation distance or Kendall correlation distance).
 
