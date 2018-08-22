@@ -37,7 +37,7 @@ Use the K-means clustering concept for the following part. Use extensively the a
  
 2.	Determine the most optimal number of clusters for the above dataset by the elbow method of clustering. Use the following steps for the same: (For more information, go to https://en.wikipedia.org/wiki/Elbow_method_(clustering) ). 
 
-[If you are using R, fviz_nbclust function will be helpful]
+    [If you are using R, fviz_nbclust function will be helpful]
 
     a.	Fine the K-means of clustering algorithm for different values of k. Use at least 5 K values. 
 
