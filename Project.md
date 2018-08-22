@@ -23,7 +23,7 @@ This is the final project for this machine learning course and it will test some
 Use the K-means clustering concept for the following part. Use extensively the appropriate tool (R or RapidMiner or Weka) based on your convenience for this section.
 1.	Use the K-means clustering algorithm for the USArrest data set by the following steps: 
 
-    [If you are using R, kmeans, centers, nstart and fviz_cluster will be helpful]
+    [If you are using R, _kmeans_, _centers_, _nstart_ and _fviz_cluster_ functions will be helpful]
 
     a.	Assign the number of clusters (K) that is to be created
 
@@ -37,7 +37,7 @@ Use the K-means clustering concept for the following part. Use extensively the a
  
 2.	Determine the most optimal number of clusters for the above dataset by the elbow method of clustering. Use the following steps for the same: (For more information, go to https://en.wikipedia.org/wiki/Elbow_method_(clustering) ). 
 
-    [If you are using R, fviz_nbclust function will be helpful]
+    [If you are using R, _fviz_nbclust_ function will be helpful]
 
     a.	Fine the K-means of clustering algorithm for different values of k. Use at least 5 K values. 
 
