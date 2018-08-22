@@ -38,7 +38,8 @@ You should expect something like this:
 5.` factor`: Conceptually, factors are variables in R which take on a limited number of different values; such variables are often referred to as categorical variables
 
 
-Part B.
+**Part B.**
+
 Give 3 to 4 lines definition of each of the following concepts: 
 
 1. Train Dataset
