@@ -4,7 +4,7 @@ The basics of R:
 
 R is excellent with working with Data. With very little amount of R code you can do a lot of manipulating Data.
  
-This exercise will cover some of the basic of data analysis and manipulation with R. In this assignment we would look at the likelihood of a passenger on the titanic surviving the sink based on their ticket class on the titanic using R basics and simple Histogram chart. 
+This exercise will cover some of the basic of data analysis and manipulation with R. In this assignment, we would look at the likelihood of a passenger on the titanic surviving the sink based on their ticket class on the titanic using R basics and simple Histogram chart. 
 
 1.	**Setting up your environment**: Download R studio and R “RStudio provides popular open source and enterprise-ready professional software for the R statistical computing environment.”
 2.	Go to [Kaggle]( https://www.kaggle.com/) competitions.Get the titanic test and train dataset. You would have to sign up to Kaggle or you would not have access to the competitions. 
@@ -40,12 +40,11 @@ You should expect something like this:
 
 **Part B.**
 
-Give 3 to 4 lines definition of each of the following concepts: 
+Give 2 to 3 lines definition of each of the following concepts: 
 
-1. Train Dataset
-2. Data.frame
-3. rep
-4. rbind
-5. factor
-6. str
+1. Data.frame
+2. rep
+3. rbind
+4. factor
+5. str
 
