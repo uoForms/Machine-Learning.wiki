@@ -46,6 +46,7 @@
 * [Assignment 1](https://github.com/uoForms/Data-Mining/wiki/Assignment-1)
 * [Assignment 2](https://github.com/uoForms/Data-Mining/wiki/Assignment-2)
 * [Project](https://github.com/uoForms/Data-Mining/wiki/Project)
+* [Project2](https://github.com/uoForms/Data-Mining/wiki/Project2)
 
 **Advanced Topics**
 
