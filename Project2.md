@@ -24,4 +24,4 @@ b)	Use any of the following methods to remove NA:
 i)	Deleting the rows with NA,
 ii)	Replacing with mean of the variable. 
 iii)	Replacing with minimum of the variable. 
-               Deliverable: Justify your choice. 
+_Justify your choice. _
