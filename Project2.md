@@ -17,8 +17,10 @@ i.	PClass
 ii.	Survived
 Deliverable: Show screenshot o your code and structure of data frame. 
 3.	Analyze your data frame to find the values that are NA. 
-a)    How many variables has NAs and how many rows has NAs? 
-b)	Use any of the following methods to remove NA.
+a)      How many variables has NAs and how many rows has NAs? 
+
+b)	Use any of the following methods to remove NA:
+
 i)	Deleting the rows with NA,
 ii)	Replacing with mean of the variable. 
 iii)	Replacing with minimum of the variable. 
