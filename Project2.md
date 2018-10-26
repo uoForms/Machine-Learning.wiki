@@ -1,8 +1,8 @@
-### **Machine Learning Project – Regression Analysis.**
+# **Machine Learning Project – Regression Analysis.**
 
 In this project we will developing a regression algorithm to classify the possibility of surviving the titanic using some independent variables. 
 
-## **Part 1- Training algorithm **
+### **Part 1- Training algorithm **
 
 **Data Preparation**
 
