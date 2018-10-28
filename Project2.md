@@ -29,3 +29,28 @@ i)	Deleting the rows with NA,
 ii)	Replacing with mean of the variable. 
 iii)	Replacing with minimum of the variable. 
             _Justify your choice. _
+
+**Logistic Regression**
+
+4.	Run the logistic regression using glm() function using all the variables in your data frame.
+_**Deliverable:**_ Provide a screenshot of the summary of logistic regression
+5.	Rank
+_**Deliverable:**_ Provide a screenshot of your output. Note that you don’t have to capture everything. 
+6.	Show a graph that compares how your algorithm predicted your data compared to the actual value. 
+Note that you will need ggplot2 libraries for this part. 
+_**Deliverable: **_Provide a screenshot of your graph.
+
+
+## Part 2 - Testing Algorithm with new data
+
+7.	Repeat step 1, 2 and 3 on the test data set. 
+**Deliverable**: same as above. Skip Deliverable for 3b if you are using the same method. 
+8.	Use the logistic model you created in Part 1 to run a prediction of the test data frame. 
+Deliverable: Provide screen shot of your prediction probability. 
+9.	Create a vector and fill it in with “0”, the size of your test data frame. For example, if your test data frame has an observation of 10 rows, make the vector length 10. 
+**Deliverable:** Provide screenshot of your vector. 
+10.	Fill in the Vector with “1” if your prediction is greater than 0.5
+**Deliverable:** Provide screenshot of your new vector. Bind the new vector to your original test data. 
+
+**Final Deliverable**
+Provide a Zip of your code, work space and project documentation. 
