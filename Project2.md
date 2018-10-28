@@ -1,4 +1,4 @@
-# **Machine Learning Project – Regression Analysis.**
+# **Project – Regression Analysis.**
 
 In this project you will be developing a logistic regression algorithm to classify the possibility of passengers in the Titanic surviving sink using some independent variables(categorical and continuous variable). 
 
