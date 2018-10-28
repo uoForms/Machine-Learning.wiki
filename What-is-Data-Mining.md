@@ -1,0 +1,1 @@
+Data mining is generally defined as the process of discovering relevant patterns from data. 
