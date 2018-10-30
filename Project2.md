@@ -1,7 +1,9 @@
 # **Project – Regression Analysis.**
 
 In this project you will be developing a logistic regression algorithm to classify the possibility of passengers surviving the Titanic sink, using some independent variables(categorical and continuous variable). 
+
 **Note**: Rstudio is the recommended tool for this project, because it is what was used to define this project. 
+
 Link to dataset: [Titanic dataset](https://www.kaggle.com/c/titanic/data)
 
 ## Part 1- Training algorithm
@@ -74,3 +76,8 @@ _**Deliverable: **_Provide a screenshot of your graph.
 
 **Final Deliverable**
 Provide a Zip of your code, work space and project documentation. 
+
+**Useful tutorial**
+1. [Tutorial 1](https://www.youtube.com/watch?v=C4N3_XJJ-jU&index=4&list=PLXmoRYUKKcphZyaqEGsFai9ScJoPxrpPt&t=0s)
+
+2.[Tutorial 2]( https://www.youtube.com/watch?v=mteljf020EE&index=6&list=PLXmoRYUKKcphZyaqEGsFai9ScJoPxrpPt&t=0s)
