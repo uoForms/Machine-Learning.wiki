@@ -4,7 +4,7 @@ In this project you will be developing a logistic regression algorithm to classi
 
 **Note**: Rstudio is the recommended tool for this project, because it is what was used to define this project. 
 
-Link to dataset: [Titanic dataset](https://www.kaggle.com/c/titanic/data)
+Link to dataset: Download test and train dataset from this link: [Titanic dataset](https://www.kaggle.com/c/titanic/data)
 
 ## Part 1- Training algorithm
 
