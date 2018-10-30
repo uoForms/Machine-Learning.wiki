@@ -77,7 +77,7 @@ _**Deliverable: **_Provide a screenshot of your graph.
 **Final Deliverable**
 Provide a Zip of your code, work space and project documentation. 
 
-**Useful tutorial**
+**Useful tutorials**
 1. [Tutorial 1](https://www.youtube.com/watch?v=C4N3_XJJ-jU&index=4&list=PLXmoRYUKKcphZyaqEGsFai9ScJoPxrpPt&t=0s)
 
 2.[Tutorial 2]( https://www.youtube.com/watch?v=mteljf020EE&index=6&list=PLXmoRYUKKcphZyaqEGsFai9ScJoPxrpPt&t=0s)
