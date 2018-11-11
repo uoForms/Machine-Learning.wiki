@@ -6,12 +6,12 @@
 **Basic Concepts (F)**
 
 * [What is Data Mining?](https://github.com/uoForms/Data-Mining/wiki/What-is-Data-Mining)
-* [Data mining goals](https://github.com/uoForms/Data-Mining/wiki)
-* [Data objects and statistical concepts.](https://github.com/uoForms/Data-Mining/wiki)
-* [Machine Learning techniques](https://github.com/uoForms/Data-Mining/wiki)
-* [Supervised vs. Unsupervised Learning](https://github.com/uoForms/Data-Mining/wiki)
-* [Applications](https://github.com/uoForms/Data-Mining/wiki)
-* [Related Technologies](https://github.com/uoForms/Data-Mining/wiki/Related-Technologies)
+* [Data mining goals](https://github.com/uoForms/Data-Mining/wiki/Data-mining-goals)
+* [Data objects and statistical concepts](https://github.com/uoForms/Data-Mining/wiki/Data-objects-and-statistical-concepts)
+* [Machine Learning techniques](https://github.com/uoForms/Data-Mining/wiki/Machine-Learning-techniques)
+* [Supervised vs. Unsupervised Learning](https://github.com/uoForms/Data-Mining/wiki/Supervised-vs.-Unsupervised-Learning)
+* [Applications](https://github.com/uoForms/Data-Mining/wiki/Applications)
+* [Related Technologies](https://github.com/uoForms/Data-Mining/wiki/Related-Technologies/Related-Technologies)
 
 
 **Machine Learning Algorithms (A)**
@@ -36,10 +36,10 @@
 
 **Machine Learning tool tutorials (F)**
 
-* [System R](https://github.com/uoForms/Data-Mining/wiki)
-* [Rstudio](https://github.com/uoForms/Data-Mining/wiki)
-* [Rapid Miner](https://github.com/uoForms/Data-Mining/wiki) 
-* [Weka](https://github.com/uoForms/Data-Mining/wiki)
+* [System R](https://github.com/uoForms/Data-Mining/wiki/System-R)
+* [Rstudio](https://github.com/uoForms/Data-Mining/wiki/Rstudio)
+* [Rapid Miner](https://github.com/uoForms/Data-Mining/wiki/Rapid-Miner) 
+* [Weka](https://github.com/uoForms/Data-Mining/wiki/Weka)
 
 **Assignment**
 
@@ -54,16 +54,16 @@
 
 **Data warehouse and OLAP (D)**
 
-* [Relational databases](https://github.com/uoForms/Data-Mining/wiki)
-* [Data warehouse concept](https://github.com/uoForms/Data-Mining/wiki)
-* [What is OLAP](https://github.com/uoForms/Data-Mining/wiki)
+* [Relational databases](https://github.com/uoForms/Data-Mining/wiki/Relational-databases)
+* [Data warehouse concept](https://github.com/uoForms/Data-Mining/wiki/Data-warehouse-concept)
+* [What is OLAP](https://github.com/uoForms/Data-Mining/wiki/What-is-OLAP)
 
 **Data preprocessing concepts (D)**
  
-* [Data cleaning](https://github.com/uoForms/Data-Mining/wiki)
-* [Data integration](https://github.com/uoForms/Data-Mining/wiki)
-* [Data reduction](https://github.com/uoForms/Data-Mining/wiki)
-* [Data transformation](https://github.com/uoForms/Data-Mining/wiki)
-* [Data discretization](https://github.com/uoForms/Data-Mining/wiki)
+* [Data cleaning](https://github.com/uoForms/Data-Mining/wiki/Data-cleaning)
+* [Data integration](https://github.com/uoForms/Data-Mining/wiki/Data-integration)
+* [Data reduction](https://github.com/uoForms/Data-Mining/wiki/Data-reduction)
+* [Data transformation](https://github.com/uoForms/Data-Mining/wiki/Data-transformation)
+* [Data discretization](https://github.com/uoForms/Data-Mining/wiki/Data-discretization)
 
 
