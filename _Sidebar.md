@@ -9,7 +9,6 @@
 * [Data mining goals](https://github.com/uoForms/Data-Mining/wiki/Data-mining-goals)
 * [Data objects and statistical concepts](https://github.com/uoForms/Data-Mining/wiki/Data-objects-and-statistical-concepts)
 * [Machine Learning techniques](https://github.com/uoForms/Data-Mining/wiki/Machine-Learning-techniques)
-* [Supervised vs. Unsupervised Learning](https://github.com/uoForms/Data-Mining/wiki/Supervised-vs.-Unsupervised-Learning)
 * [Applications](https://github.com/uoForms/Data-Mining/wiki/Applications)
 * [Related Technologies](https://github.com/uoForms/Data-Mining/wiki/Related-Technologies/Related-Technologies)
 
