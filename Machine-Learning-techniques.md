@@ -7,10 +7,12 @@ Also known as Classification. In this technique the classes of your result are p
 
 Major types of supervised learning are: Linear regression, Logistic regression, decision tree, random forest and neural networks. 
 
-**Unsupervised Learning **
+**Unsupervised Learning**
 
 Also known as clustering. In this techniques observations are set into groups, with members of each group being highly similar and dissimilar to members of another group. It is mostly used in marketing to separate customers into different groups. 
 
 Major types of unsupervised learning are: K-means algorithm, hierarchical clustering, fuzzy c-means clustering. 
 
-Choosing the technique to use for machine-learning depends on what questions you are trying to answer and the kind of data-set. 
+* Choosing the technique to use for machine-learning depends on what questions you are trying to answer and the kind of data-set. 
+
+For more info [How machine learning works.](https://www.mathworks.com/discovery/machine-learning.html)
