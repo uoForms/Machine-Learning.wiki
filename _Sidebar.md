@@ -13,6 +13,13 @@
 * [Applications](https://github.com/uoForms/Data-Mining/wiki/Applications)
 * [Related Technologies](https://github.com/uoForms/Data-Mining/wiki/Related-Technologies/Related-Technologies)
 
+**Data preprocessing concepts (D)**
+ 
+* [Data cleaning](https://github.com/uoForms/Data-Mining/wiki/Data-cleaning)
+* [Data integration](https://github.com/uoForms/Data-Mining/wiki/Data-integration)
+* [Data reduction](https://github.com/uoForms/Data-Mining/wiki/Data-reduction)
+* [Data transformation](https://github.com/uoForms/Data-Mining/wiki/Data-transformation)
+* [Data discretization](https://github.com/uoForms/Data-Mining/wiki/Data-discretization)
 
 **Machine Learning Algorithms (A)**
 
@@ -57,13 +64,5 @@
 * [Relational databases](https://github.com/uoForms/Data-Mining/wiki/Relational-databases)
 * [Data warehouse concept](https://github.com/uoForms/Data-Mining/wiki/Data-warehouse-concept)
 * [What is OLAP](https://github.com/uoForms/Data-Mining/wiki/What-is-OLAP)
-
-**Data preprocessing concepts (D)**
- 
-* [Data cleaning](https://github.com/uoForms/Data-Mining/wiki/Data-cleaning)
-* [Data integration](https://github.com/uoForms/Data-Mining/wiki/Data-integration)
-* [Data reduction](https://github.com/uoForms/Data-Mining/wiki/Data-reduction)
-* [Data transformation](https://github.com/uoForms/Data-Mining/wiki/Data-transformation)
-* [Data discretization](https://github.com/uoForms/Data-Mining/wiki/Data-discretization)
 
 
