@@ -12,8 +12,8 @@
 * [Applications](https://github.com/uoForms/Data-Mining/wiki/Applications)
 * [Related Technologies](https://github.com/uoForms/Data-Mining/wiki/Related-Technologies/Related-Technologies)
 
-**Data preprocessing concepts (D)**
- 
+[Data preprocessing concepts](https://github.com/uoForms/Data-Mining/wiki/Data-preprocessing-concepts)
+
 * [Data cleaning](https://github.com/uoForms/Data-Mining/wiki/Data-cleaning)
 * [Data integration](https://github.com/uoForms/Data-Mining/wiki/Data-integration)
 * [Data reduction](https://github.com/uoForms/Data-Mining/wiki/Data-reduction)
