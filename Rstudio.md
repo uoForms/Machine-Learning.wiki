@@ -1,4 +1,8 @@
+RStudio is a free and open-source integrated development environment (IDE) for R, a programming language for statistical computing and graphics.
+
 Various tutorial references:
+
+https://en.wikipedia.org/wiki/RStudio
 
 R Tutorial. (n.d.). Retrieved November 12, 2018, from https://www.tutorialspoint.com/r/index.htm
 
