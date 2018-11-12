@@ -6,4 +6,4 @@ We live in a world that data is collected in high volume and speed; the term "Bi
 
 **Reference**
 
-Jiawei Han, Data Mining concepts and techniques. 
+Jiawei Han, Data Mining concepts and techniques, Third Edition. 
