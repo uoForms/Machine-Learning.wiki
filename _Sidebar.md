@@ -3,7 +3,7 @@
 * [Home](https://github.com/uoForms/Data-Mining/wiki/Home)
 * [Getting Started](https://github.com/uoForms/Data-Mining/wiki/Getting-Started)
 
-**Basic Concepts (F)**
+**Basic Concepts**
 
 * [What is Data Mining?](https://github.com/uoForms/Data-Mining/wiki/What-is-Data-Mining)
 * [Data mining goals](https://github.com/uoForms/Data-Mining/wiki/Data-mining-goals)
@@ -16,11 +16,10 @@
 
 * [Data cleaning](https://github.com/uoForms/Data-Mining/wiki/Data-cleaning)
 * [Data integration](https://github.com/uoForms/Data-Mining/wiki/Data-integration)
-* [Data reduction](https://github.com/uoForms/Data-Mining/wiki/Data-reduction)
 * [Data transformation](https://github.com/uoForms/Data-Mining/wiki/Data-transformation)
-* [Data discretization](https://github.com/uoForms/Data-Mining/wiki/Data-discretization)
+* [Data reduction](https://github.com/uoForms/Data-Mining/wiki/Data-reduction)
 
-**Machine Learning Algorithms (A)**
+**Machine Learning Algorithms**
 
 * Association rules
     * [What is association rules](https://github.com/uoForms/Data-Mining/wiki)
@@ -40,7 +39,7 @@
     * [K-Means Clustering](https://github.com/uoForms/Data-Mining/wiki/K-Means-Clustering)
     * [Hierarchical Clustering](https://github.com/uoForms/Data-Mining/wiki/Hierarchical-Clustering)
 
-**Machine Learning tool tutorials (F)**
+**Machine Learning tool tutorials**
 
 * [System R](https://github.com/uoForms/Data-Mining/wiki/System-R)
 * [Rstudio](https://github.com/uoForms/Data-Mining/wiki/Rstudio)
@@ -58,7 +57,7 @@
 
 * [Text Mining, Bayesian approach, Web Mining](https://github.com/uoForms/Data-Mining/wiki)
 
-**Data warehouse and OLAP (D)**
+**Data warehouse and OLAP**
 
 * [Relational databases](https://github.com/uoForms/Data-Mining/wiki/Relational-databases)
 * [Data warehouse concept](https://github.com/uoForms/Data-Mining/wiki/Data-warehouse-concept)
