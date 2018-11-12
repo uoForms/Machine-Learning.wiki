@@ -1,0 +1,1 @@
+Regression method is one of the most common classification algorithm used in data-science. 
