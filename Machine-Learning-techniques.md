@@ -3,7 +3,7 @@ Machine learning generally has two broad techniques: Supervised learning and Uns
 
 **Supervised Learning**
 
-Also known as Classification. In this technique the classes of your result are predefined. A data-set with known input and known result; otherwise known as "train data-set" is used to train selected algorithm to generate a prediction. Also to make the prediction of your algorithm data-scientist usually employ [cross-validation](https://www.youtube.com/watch?v=OwPQHmiJURI)
+Also known as Classification. In this technique the classes of your result are predefined. A data-set with known input and known result; otherwise known as "train data-set" is used to train selected algorithm to generate a prediction. Also to improve the preciseness of prediction for your algorithm, data-scientist employ [cross-validation].(https://www.youtube.com/watch?v=OwPQHmiJURI)
 
 Major types of supervised learning are: Linear regression, Logistic regression, decision tree, random forest and neural networks. 
 
