@@ -7,7 +7,7 @@ Various strategies involved for Data Reduction are:
 * Numerosity reduction
 * Discretization and concept hierachy generation
 
-For more information refer
+For more information refer:
 
 Data Preprocessing Techniques for Data Mining. (n.d.). Retrieved from http://www.iasri.res.in/ebook/win_school_aa/notes/Data_Preprocessing.pdf
 
