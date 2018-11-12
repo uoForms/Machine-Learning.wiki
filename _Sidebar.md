@@ -33,7 +33,7 @@
     * [Neural sets](https://github.com/uoForms/Data-Mining/wiki)
 * Prediction
     * [Bayesian networks](https://github.com/uoForms/Data-Mining/wiki)
-    * [Regression methods](https://github.com/uoForms/Data-Mining/wiki/Regression-methods)
+    * [Regression methods](https://github.com/uoForms/Data-Mining/wiki/Regression)
     * [Linear models ](https://github.com/uoForms/Data-Mining/wiki)
     * [Assessing Prediction Performance](https://github.com/uoForms/Data-Mining/wiki)
 * [Clustering](https://github.com/uoForms/Data-Mining/wiki/Clustering)
