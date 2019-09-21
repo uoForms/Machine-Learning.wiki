@@ -5,7 +5,7 @@
 
 **Basic Concepts**
 
-* [What is Data Mining?](https://github.com/uoForms/Advanced-Statistics-with-Python/wiki/What-is-Data-Mining)
+* [What is Data Mining?](https://github.com/uoForms/Data-Mining/wiki/What-is-Data-Mining)
 * [Data mining goals](https://github.com/uoForms/Data-Mining/wiki/Data-mining-goals)
 * [Data objects and statistical concepts](https://github.com/uoForms/Data-Mining/wiki/Data-objects-and-statistical-concepts)
 * [Machine Learning techniques](https://github.com/uoForms/Data-Mining/wiki/Machine-Learning-techniques)
